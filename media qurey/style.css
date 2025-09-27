@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 24px;
+    align-items: center;
+    background-color: #222;
+    position:sticky;
+    color: white;
+    top: 0;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    margin: 0px 19px;
+    transition: color 0.3s;
+    margin-right: 20px;
+}
+header nav a:hover{
+    color:  #00bcd4;
+}
+.home{
+      height: 90vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(
+    https://cdn.pixabay.com/photo/2022/09/27/19/46/ai-generated-7483596_960_720.jpg
+  ) center/contain no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.home-ad h1{
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.home-ad p{
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+    background-color:#00bcd4;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+.btn:hover{
+    background-color:#0097a7;
+    transition: all 0.5s;
+    color: black;
+}
+.about {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+}
+.services{
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+.services h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box{
+    background: #f4f4f4;
+    padding: 25px;
+    flex: 1;
+    min-width: 250px;
+    border-radius: 8px;
+}
+
+.box:hover{
+    transform: translateY(-10px);
+    transition: all 0.3s;
+}
+.box h3{
+    margin-bottom: 15px;
+   color:  #00bcd4;
+}
+.footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width:1400px) {
+    .home-ad h1{
+        font-size: 100px;
+    }
+}
+
+@media (max-width:1200px) {
+    .home-ad p{
+        font-size: 30px;
+    }
+}
+
+@media (max-width:960px) {
+.home-ad h1{
+    font-size: 50px;
+}
+.home-ad p{
+    font-size: 30px;
+}
+header{
+    padding: 5px;
+}
+.about h2{
+    font-size: 50px;
+}
+.about p{
+    font-size: 20px;
+}
+.services h2{
+    font-size: 50px;
+}
+.footer{
+    padding: 7px;
+}
+
+}
+
+
+/* -tablet-- */
+
+@media (max-width: 768px) {
+  .about h2 {
+    font-size: 30px;
+  }
+  .services h2 {
+    font-size: 30px;
+  }
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    display: none;
+  }
+  .home-ad h1 {
+    font-size: 30px;
+  }
+  .home-ad {
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .home-ad a {
+    width: 200px;
+  }
+}
+
+
+@media (max-width: 476px) {
+  .home-ad p {
+    font-size: 15px;
+  }
+  .about p {
+    font-size: 15px;
+  }
+}
